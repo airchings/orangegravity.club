@@ -1,0 +1,89 @@
+/* 字体由得意黑 Smiley Sans 子集化而来（SIL OFL 1.1，见 assets/og-display-LICENSE.txt） */
+@font-face{font-family:"OG Display";src:url(assets/og-display.woff2) format("woff2");font-display:swap}
+:root{
+  --ink:#2E1458;--violet:#A06BE0;--lilac:#CDA6F7;--mist:#F0E5FC;--pink:#F596C6;--orange:#FF6414;--cream:#FFF1DC;
+  --pad:clamp(20px,4.5vw,72px);
+  --display:"OG Display","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.7 "PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;color:var(--ink);background:var(--mist)}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:2px}
+img,svg{display:block}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:12px;background:#fff;padding:10px 16px;z-index:2}
+.skip:focus{left:12px}
+h1,h2,.tagline,.big,.mail,.cards span{font-family:var(--display);font-weight:400;line-height:1.15}
+
+.hero{min-height:100vh;min-height:100svh;padding:clamp(16px,2.4vw,32px) var(--pad) clamp(32px,5vh,64px);display:flex;flex-direction:column;overflow:hidden}
+nav{display:flex;justify-content:flex-end;gap:8px;margin-right:-14px}
+nav a{padding:10px 14px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.mark{width:min(100%,118vh);margin:auto;overflow:visible;touch-action:pan-y}
+.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:24px}
+.word{width:clamp(250px,31vw,500px);height:auto}
+.tagline{font-size:clamp(28px,3.3vw,54px)}
+
+.say{background:var(--ink);color:#fff;padding:clamp(88px,15vw,220px) var(--pad)}
+.say .big{font-size:clamp(33px,7.1vw,124px);line-height:1.2}
+.say .big span{display:block}
+.say .big span+span{text-align:right;color:var(--lilac)}
+.say .small{margin-top:clamp(40px,6vw,88px);font-size:clamp(18px,1.6vw,24px)}
+
+.cards{background:var(--cream);padding:clamp(72px,9vw,140px) var(--pad)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 48px;flex-wrap:wrap}
+h2{font-size:clamp(42px,6.4vw,104px)}
+.head p{max-width:24em}
+.cards ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.8vw,28px);margin-top:clamp(40px,5vw,72px)}
+/* 错落的高低取自标志里几根条的节奏 */
+.cards li:nth-child(1){margin-top:72px}
+.cards li:nth-child(2){margin-top:0}
+.cards li:nth-child(3){margin-top:96px}
+.cards li:nth-child(4){margin-top:36px}
+.cards li a{display:block;text-decoration:none}
+.cards img{width:100%;height:auto;border-radius:22px;background:#f3dfc4;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.cards li a:hover img{transform:translateY(-10px)}
+.cards span{display:block;margin-top:14px;font-size:24px}
+.note{margin-top:48px;font-size:14px}
+
+.contact{background:var(--orange);padding:clamp(72px,10vw,160px) var(--pad) 32px;min-height:88vh;min-height:88svh;display:flex;flex-direction:column}
+.contact h2{font-size:clamp(28px,3.3vw,54px)}
+.mail{font-size:clamp(46px,9.2vw,168px);line-height:1;margin-top:.22em;text-decoration:none;align-self:flex-start}
+.mail:hover{text-decoration:underline;text-decoration-thickness:.05em;text-underline-offset:.12em}
+.act{display:flex;align-items:center;gap:16px;margin-top:36px;min-height:52px}
+button,dialog a,.lost a{font:inherit;color:#fff;background:var(--ink);border:0;border-radius:99px;padding:11px 26px;cursor:pointer;text-decoration:none}
+button:hover,dialog a:hover,.lost a:hover{background:#45237d}
+footer{margin-top:auto;padding-top:72px;display:flex;align-items:center;gap:16px 32px;flex-wrap:wrap;font-size:15px}
+footer a{margin-left:auto;padding:10px 0}
+
+dialog{border:0;padding:0;background:none;margin:auto;max-width:none;max-height:none}
+dialog::backdrop{background:rgb(30 10 62/.92)}
+dialog img{width:auto;height:auto;max-width:92vw;max-height:calc(100vh - 120px);max-height:calc(100dvh - 120px);border-radius:16px}
+dialog div{display:flex;justify-content:center;gap:12px;margin-top:18px}
+dialog a{background:var(--orange);color:var(--ink)}
+dialog a:hover{background:#ff8442}
+dialog button{background:#fff;color:var(--ink)}
+dialog button:hover{background:var(--mist)}
+dialog :focus-visible{outline-color:#fff}
+.say :focus-visible{outline-color:#fff}
+
+.lost{min-height:100vh;display:grid;place-content:center;justify-items:center;text-align:center;gap:18px;padding:32px}
+.lost svg{width:min(74vw,420px);overflow:visible;margin-bottom:24px}
+.lost h1{font-size:clamp(40px,7vw,80px)}
+
+@media (max-width:799px){
+  .hero{padding-bottom:36px}
+  .mark{width:112%;margin:auto -6%}
+  .intro{flex-direction:column;align-items:flex-start;gap:22px}
+  .word{width:min(78vw,340px)}
+  .tagline{font-size:34px}
+  .say .big span+span{text-align:left;margin-top:.5em}
+  .cards ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad)*-1);padding:0 var(--pad) 8px;scroll-padding-inline:var(--pad)}
+  .cards li{flex:0 0 72vw;scroll-snap-align:start}
+  .cards li:nth-child(n){margin-top:0}
+  .cards li a:hover img{transform:none}
+  .note{margin-top:28px}
+  .mail{font-size:min(13vw,92px)}
+  footer a{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cards img{transition:none}}
