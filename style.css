@@ -100,8 +100,14 @@ dd{margin:6px 0 0}
 .list li{padding:14px 0 14px 30px;border-bottom:1px solid var(--line);position:relative;color:var(--ink)}
 .list li::before{content:"";position:absolute;left:4px;top:1.75em;width:10px;height:10px;border-radius:50%;background:var(--orange);transform:translateY(-50%)}
 .plus{margin-top:24px}
-.offer{background:#F6F0FD}
-.offer .cols3,.flow .run{margin-top:clamp(32px,4vw,56px)}
+.tint{background:#F6F0FD}
+.terms{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px clamp(24px,4vw,72px)}
+.terms dl div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.terms dl div:last-child{border-bottom:1px solid var(--line)}
+.terms dd{margin:0;color:var(--ink)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,5vw,88px);margin-top:clamp(32px,4vw,56px)}
+.grid2 p{margin-top:10px}
+.flow .run{margin-top:clamp(32px,4vw,56px)}
 .apply{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(36px,6vw,104px);padding-top:0;align-items:start}
 .know{background:var(--mist);border-radius:12px;padding:clamp(24px,3vw,44px);color:var(--ink)}
 .know p{margin-top:14px}
@@ -139,7 +145,7 @@ footer a:hover{text-decoration:underline}
   .js .top nav a[aria-current]{color:var(--deep);font-weight:700}
   .js .top nav .btn{margin-top:20px;text-align:center;padding:14px}
   html:not(.js) .top{height:auto;flex-wrap:wrap;padding-block:12px}
-  .hero,.intro,.split,.split.rev,.ph,.apply,.about,.contact{grid-template-columns:minmax(0,1fr)}
+  .hero,.intro,.split,.split.rev,.ph,.apply,.about,.contact,.terms,.grid2{grid-template-columns:minmax(0,1fr)}
   .hero{padding:44px 0 36px;gap:36px}
   .hero .lead{padding:0 var(--pad)}
   .hero h1{font-size:clamp(33px,9.4vw,52px)}
@@ -166,6 +172,7 @@ footer a:hover{text-decoration:underline}
 @media (max-width:599px){
   .signs{grid-template-columns:minmax(0,1fr)}
   .mail{font-size:min(8.4vw,40px)}
+  .terms dl div{grid-template-columns:5.5em minmax(0,1fr)}
   .facts dl div{grid-template-columns:5.5em minmax(0,1fr)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
