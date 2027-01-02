@@ -1,5 +1,5 @@
 /* 橙色引力。大标题：得意黑（OFL，见 assets/og-title-LICENSE.txt）；正文：系统黑体。800px 以下为手机版 */
-@font-face{font-family:"OG Title";src:url(../assets/og-title.woff2?v=og5) format("woff2");font-display:swap}
+@font-face{font-family:"OG Title";src:url(../assets/og-title.woff2?v=og6) format("woff2");font-display:swap}
 :root{--ink:#241531;--grape:#43246F;--orange:#FF661B;--lilac:#CEA3F6;--pink:#F49FC8;--blush:#FFF1F8;--paper:#FFFCFA;--mute:#66596E;--line:#E9D9EE;--pad:max(64px,calc((100vw - 1320px)/2));--title:"OG Title","PingFang SC","Microsoft YaHei",sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
